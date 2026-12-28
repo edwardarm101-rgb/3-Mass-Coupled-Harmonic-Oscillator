@@ -48,7 +48,7 @@ for i, ax in enumerate(axes):
     ax.plot(t, x1, label='Mass 1')
     ax.plot(t, x2, label='Mass 2')
     ax.plot(t, x3, label='Mass 3')
-    ax.set_title(f'Normal Mode {i + 1} (Frequency: {np.round(omega, 5)})')
+    ax.set_title(f'The Normal Mode {i + 1} (Frequency: {np.round(omega, 5)})')
     ax.set_ylabel('Displacement')
     ax.grid(True, alpha=0.4)
     ax.legend(loc='upper right')
